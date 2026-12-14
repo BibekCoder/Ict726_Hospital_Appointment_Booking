@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Appointment Booker: a demonstration hospital appointment booking website.">
+    <title>About us | Appointment Booker</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html"><img src="images/logo.svg" alt="" width="46" height="46"><span>Appointment<span class="brand-accent"> Booker</span></span></a>
+            <nav aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="doctors.html">Doctors</a></li><li><a href="appointments.html">Appointments</a></li><li><a href="about.html" aria-current="page">About us</a></li></ul></nav>
+            <a class="button primary header-book" href="booking.html">Book an appointment</a>
+        </div>
+    </header>
+    <main id="main" class="container" tabindex="-1">
+        <section class="page-intro"><p class="eyebrow">About the service</p><h1>About us</h1><p>Appointment Booker is a student project designed to make the hospital booking journey simple, clear and accessible.</p></section>
+        <section class="about-panel"><h2>How to book</h2><ol class="steps"><li><strong>Find a doctor</strong><p>Search by name or medical specialty.</p></li><li><strong>Choose a time</strong><p>Pick a date and one of the available time slots.</p></li><li><strong>Review and confirm</strong><p>Check your choice and confirm the demonstration booking.</p></li></ol>
+            <video controls preload="none" playsinline poster="media/booking-guide-poster.png" width="960" height="540" aria-label="Silent booking guide"><source src="media/booking-guide.mp4" type="video/mp4"><track kind="captions" src="media/booking-guide.vtt" srclang="en" label="English" default>Your browser does not support video. The instructions are listed above.</video><p class="small"> The three steps above provide the same information in text.</p>
+        </section>
+        <section class="about-panel" id="privacy"><h2>Privacy and accessibility</h2><p>This demo website does not collect patient names, contact details, medical histories or payment information. It stores only fictional appointment selections and cancellations in your browser using local storage, when available. No booking data is sent to a server.</p><p>Use the keyboard to navigate, zoom in to enlarge text and access all pages on a mobile device. You can clear your demonstration bookings at any time.</p><button class="button outline" id="reset-demo" type="button">Reset demo appointments</button><p id="reset-message" role="status"></p></section>
+        <aside class="demo-note"><strong>Important:</strong> This site is not a real hospital service and must not be used for medical advice or emergencies. In an emergency in Australia, call 000.</aside>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <nav aria-label="Footer navigation"><a href="about.html">About us</a><a href="doctors.html">Doctors</a><a href="history.html">History</a><a href="about.html#privacy">Privacy</a></nav>
+            <p>&copy; 2026 Appointment Booker</p>
+        </div>
+    </footer>
+</body>
+</html>

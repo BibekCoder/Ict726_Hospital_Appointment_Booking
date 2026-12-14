@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Appointment Booker: a demonstration hospital appointment booking website.">
+    <title>Current appointments | Appointment Booker</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html"><img src="images/logo.svg" alt="" width="46" height="46"><span>Appointment<span class="brand-accent"> Booker</span></span></a>
+            <nav aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="doctors.html">Doctors</a></li><li><a href="appointments.html" aria-current="page">Appointments</a></li><li><a href="about.html">About us</a></li></ul></nav>
+            <a class="button primary header-book" href="booking.html">Book an appointment</a>
+        </div>
+    </header>
+    <main id="main" class="container" tabindex="-1">
+        <section class="page-intro"><p class="eyebrow">Your visits</p><h1>Appointments</h1><p>View and manage your upcoming demonstration appointments.</p></section>
+        <nav class="tabs" aria-label="Appointment views"><a href="appointments.html" class="tab active" aria-current="page">Current</a><a href="history.html" class="tab">History</a></nav>
+        <section aria-label="Upcoming appointments" class="appointment-section">
+            <div id="current-list" class="appointment-list"><noscript>Enable JavaScript to view appointments.</noscript></div>
+            <p id="appointment-message" role="status" aria-live="polite"></p>
+            <a class="button primary" href="booking.html">Book another appointment</a>
+        </section>
+       
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <nav aria-label="Footer navigation"><a href="about.html">About us</a><a href="doctors.html">Doctors</a><a href="history.html">History</a><a href="about.html#privacy">Privacy</a></nav>
+            <p>&copy; 2026 Appointment Booker</p>
+        </div>
+    </footer>
+</body>
+</html>
